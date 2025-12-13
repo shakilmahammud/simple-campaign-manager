@@ -63,13 +63,11 @@ export default function Dashboard({ stats, recentCampaigns }) {
 
             <div className="py-12">
                 <div className="mx-auto max-w-7xl sm:px-6 lg:px-8">
-                    {/* Welcome Message */}
                     <div className="mb-8">
-                        <h1 className="text-3xl font-bold text-gray-900">Welcome back! 👋</h1>
+                        <h1 className="text-3xl font-bold text-gray-900">Welcome back! </h1>
                         <p className="mt-2 text-gray-600">Here's an overview of your email campaign activity.</p>
                     </div>
 
-                    {/* Stats Grid */}
                     <div className="mb-8 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
                         {statCards.map((stat, index) => (
                             <Card key={index} className="hover:shadow-lg transition-shadow duration-200">
@@ -98,7 +96,6 @@ export default function Dashboard({ stats, recentCampaigns }) {
                     </div>
 
                     <div className="grid gap-6 lg:grid-cols-3">
-                        {/* Recent Campaigns */}
                         <Card className="lg:col-span-2">
                             <CardHeader>
                                 <div className="flex items-center justify-between">
@@ -161,7 +158,6 @@ export default function Dashboard({ stats, recentCampaigns }) {
                             </CardContent>
                         </Card>
 
-                        {/* Quick Actions */}
                         <Card>
                             <CardHeader>
                                 <CardTitle>Quick Actions</CardTitle>
